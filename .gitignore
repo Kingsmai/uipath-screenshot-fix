@@ -230,3 +230,6 @@ screenshots/**/*.[pjPj][npNP][gG]
 screenshots/**/*.gif
 screenshots/**/*.bmp
 screenshots/**/*.webp
+
+screenshots_list.txt
+screenshots_list.json
