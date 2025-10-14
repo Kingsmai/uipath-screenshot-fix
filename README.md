@@ -30,7 +30,7 @@ Download the scripts locally and run them with Python. If Windows paths contain 
 
 ### 1. `extract_screenshots.py`
 
-**Purpose** : Extract all attribute values named `InformativeScreenshot` from a single XML file or from XML files under a directory (optionally recursive). The script deduplicates values while preserving their first-seen order and outputs the result.
+**Purpose** : Extract all attribute values named `InformativeScreenshot` from a single XAML file or from XAML files under a directory (optionally recursive). The script deduplicates values while preserving their first-seen order and outputs the result.
 
 **Usage** :
 
@@ -40,8 +40,8 @@ python extract_screenshots.py -i <input_path> -o <output_file>
 
 **Arguments** :
 
-- `-i, --input`: Input XML file or directory (required).
-- `-r, --recursive`: If the input is a directory, search for `.xml` files recursively.
+- `-i, --input`: Input XAML file or directory (required).
+- `-r, --recursive`: If the input is a directory, search for `.xaml` files recursively.
 - `-o, --output`: Output file path. If the suffix is `.json`, a JSON array will be written; otherwise a newline-separated TXT will be produced (default: `screenshots_list.txt`).
 - `--format {txt,json}`: Explicitly select output format (overrides suffix-based detection).
 

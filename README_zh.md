@@ -30,7 +30,7 @@
 
 ## 1. `extract_screenshots.py`
 
-**用途** ：从单个 XML 或目录（可递归）中提取所有属性名为 `InformativeScreenshot` 的属性值，去重并按出现顺序输出。
+**用途** ：从单个 XAML 或目录（可递归）中提取所有属性名为 `InformativeScreenshot` 的属性值，去重并按出现顺序输出。
 
 **用法** ：
 
@@ -40,8 +40,8 @@ python extract_screenshots.py -i <input_path> -o <output_file>
 
 **参数** ：
 
-- `-i, --input`：输入 XML 文件或目录（必需）。
-- `-r, --recursive`：若输入为目录，则递归查找 `.xml` 文件。
+- `-i, --input`：输入 XAML 文件或目录（必需）。
+- `-r, --recursive`：若输入为目录，则递归查找 `.xaml` 文件。
 - `-o, --output`：输出文件路径，后缀为 `.json` 时输出 JSON 数组；否则输出为每行一条的 txt（默认 `screenshots_list.txt`）。
 - `--format {txt,json}`：显式指定输出格式（覆盖后缀判断）。
 
